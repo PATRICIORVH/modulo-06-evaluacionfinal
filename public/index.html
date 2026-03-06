@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Registro de Mascotas</title>
+</head>
+
+<body>
+
+<h1>Registro de Mascotas</h1>
+
+<h2>Registrar Mascota</h2>
+
+<input id="nombre" placeholder="Nombre mascota">
+<input id="rut" placeholder="RUT dueño">
+
+<button onclick="registrarMascota()">
+Registrar
+</button>
+
+<h2>Lista de Mascotas</h2>
+
+<button onclick="verMascotas()">
+Ver Mascotas
+</button>
+
+<ul id="lista"></ul>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>
